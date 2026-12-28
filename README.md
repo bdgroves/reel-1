@@ -4,6 +4,8 @@ Videos for [brooksgroves.com](https://brooksgroves.com), kept here so the main s
 
 The pages that play them live in [bdgroves.github.io](https://github.com/bdgroves/bdgroves.github.io). `data/video-shelves.json` there says which video is on which shelf.
 
+The `salmon-river/` folder is not video: it holds the ground, river and captions for the live raft ride at https://brooksgroves.com/salmon-river/ (page and code in `bdgroves.github.io/salmon-river/`).
+
 | File | Used to be at |
 |---|---|
 | `Little-Reno-Game-Day.mp4` | `little-reno/Little-Reno-Game-Day.mp4` |
