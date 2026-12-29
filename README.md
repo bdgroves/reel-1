@@ -6,7 +6,7 @@ The pages that play them live in [bdgroves.github.io](https://github.com/bdgrove
 
 The `salmon-river/` folder is not video: it holds the ground, river and captions for the live raft ride at https://brooksgroves.com/salmon-river/ (page and code in `bdgroves.github.io/salmon-river/`).
 
-The `big-creek/` folder is not video either: it holds the ground, trees, water levels and gage record for https://brooksgroves.com/big-creek/ (page and code in `bdgroves.github.io/big-creek/`). The PNGs are data, not pictures: never convert or compress them.
+The `big-creek/` folder is not video either: it holds three.js, the ground, trees, water levels and gage record for https://brooksgroves.com/big-creek/ (page and code in `bdgroves.github.io/big-creek/`). The PNGs are data, not pictures: never convert or compress them.
 
 | File | Used to be at |
 |---|---|
