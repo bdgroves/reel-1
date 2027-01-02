@@ -34,3 +34,10 @@ The `big-creek/` folder is not video either: it holds three.js, the ground, tree
 | `wa-smoke-1080.mp4` | `blog/img/wa-smoke/wa-smoke-1080.mp4` |
 | `zermatt-diorama-1080.mp4` | `blog/img/zermatt-diorama/zermatt-diorama-1080.mp4` |
 | `zermatt-diorama.mp4` | `blog/img/zermatt-diorama/zermatt-diorama.mp4` |
+| `three-sisters/`, the ground for [the Three Sisters flight](https://brooksgroves.com/three-sisters/) | `three-sisters/` |
+| `grenadines/`, the ground for [the Grenadines flight](https://brooksgroves.com/grenadines/) | `grenadines/` |
+| `rapa-nui/`, the ground and the quarry for [the Rapa Nui flight](https://brooksgroves.com/rapa-nui/) | `rapa-nui/` |
+
+Credits and licenses for these three are in the README beside each page in
+[bdgroves.github.io](https://github.com/bdgroves/bdgroves.github.io). The Rano Raraku quarry model (`rapa-nui/quarry*`) is by Carl P. Lipo,
+Terry L. Hunt and Thomas J. Pingel, https://doi.org/10.5281/zenodo.17095895, **CC BY-NC 4.0**, simplified and relit: no commercial use.
